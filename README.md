@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/duckey11/u-pucuys-the-one-sentence-office-joke-off-58c79c87/rank.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
 [![reward](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/duckey11/u-pucuys-the-one-sentence-office-joke-off-58c79c87/reward.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
 
-One original one-sentence office joke for make.fun's "The One-Sentence Office Joke-Off" bounty, $2 in USDC. A 20-minute nap in the office nap pod gets its hero named Wellness Champion of the Month, and the system does what systems do: it books naps for the whole team.
+One original one-sentence office joke for make.fun's "The One-Sentence Office Joke-Off" bounty, $2 in USDC. A 15-minute nap in the office nap pod gets its hero named Wellness Champion of the Month, and the system does what systems do: it books naps for the whole team.
 
 ## Run it
 

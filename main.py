@@ -20,7 +20,7 @@ Output rules the program follows:
 import os
 
 JOKE = (
-    "I took a 20-minute nap in the office nap pod, and HR named me "
+    "I took a 15-minute nap in the office nap pod, and HR named me "
     "Wellness Champion of the Month, so now my manager books naps for "
     "the whole team."
 )
